@@ -1,0 +1,59 @@
+# CMake
+build/
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+*.cmake
+
+# Visual Studio
+.vs/
+.vscode/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.VC.db
+*.VC.VC.opendb
+
+# Build artifacts
+*.o
+*.obj
+*.lib
+*.exe
+*.exp
+*.pdb
+*.ilk
+*.res
+
+# Debug symbols
+Debug/
+Release/
+x64/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Test data (videos)
+test_data/
+*.webm
+*.mp4
+*.avi
+*.mov
+
+# Local environment
+.env
+.local
+
+# Temporary files
+*.tmp
+*.temp
+*.log
